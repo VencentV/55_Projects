@@ -416,3 +416,40 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python caches and tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.nox/
+
+# Python build and coverage outputs
+dist/
+build/
+*.egg-info/
+pip-wheel-metadata/
+.coverage
+.coverage.*
+htmlcov/
+
+# Repo-local sensitive artifacts (do not commit)
+private_local/
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.ovpn
+
+# Private local folders — never pushed
+CISCO/
+agent/
+Guideline/
